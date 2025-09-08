@@ -1,0 +1,17 @@
+table,th,td{border: 1px solid black;
+border-collapse: collapse;
+width: 600px;
+
+}
+tr:nth-child(even){background-color:yellow;}
+tr:nth-child(odd){background-color: red;}
+tr:nth-child(1){background-color: lightgrey;}
+tr:nth-child(3){color: white;}
+tr:nth-child(5){color: white;}
+
+
+td:nth-child(2){text-align: center;}
+td:nth-child(3){text-align: center;}
+td:nth-child(4){text-align: right;}
+th:nth-child(1){text-align: left;}
+th:nth-child(4){text-align: right;}

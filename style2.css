@@ -1,0 +1,15 @@
+table,td,tr{border: 1px solid black;
+border-collapse: collapse;
+width: 500px;
+height: 120px;}
+
+.red{background-color: red;
+color: red;}
+.blue{background-color: blue;
+color: blue;}
+.yellow{background-color: yellow;
+color: yellow;}
+.black{background-color: black;
+color:  black;}
+.green{background-color: lime;
+color: lime;}
